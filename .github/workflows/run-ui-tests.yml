@@ -54,7 +54,7 @@ jobs:
 
             # 等待 IDEA 启动
             -   name: 健康检查
-                uses: jtalk/url-health-check-action@v4
+                uses: jtalk/url-health-check-action@v5
                 with:
                     url: http://127.0.0.1:8082
                     max-attempts: 15
