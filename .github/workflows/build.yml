@@ -121,7 +121,7 @@ jobs:
 
             # 将 Kover 报告上传到 CodeCov
             -   name: 上传代码覆盖率报告
-                uses: codecov/codecov-action@v5
+                uses: codecov/codecov-action@v6
                 with:
                     files: ${{ github.workspace }}/build/reports/kover/report.xml
                     token: ${{ secrets.CODECOV_TOKEN }}
